@@ -1,0 +1,41 @@
+# CSH = Coil Sheet Horizontal
+# CSV = Coil Sheet Vertical
+# SLH = Sheet Label Horizontal
+# SLV = Sheet Label Vertical
+
+
+# Coil/strip dimensions in millimeters
+MAX_COIL_HEIGHT: 1360
+MAX_COIL_EXTENSION: 60000
+
+# Sheet maximum dimensions
+MIN_SHEET_WIDTH: 240
+MAX_SHEET_WIDTH: 300
+MIN_SHEET_HEIGHT: 200
+MAX_SHEET_HEIGHT: 240
+
+# Margins between coil and sheet
+CSH_LEFT: 30
+CSH_RIGHT: 80
+CSV_TOP: 40
+CSV_MID: 20
+CSV_BOTTOM: 40 # = CSV_TOP
+
+# Margins between sheet and label
+SLH_LEFT: 10 #20
+SLH_MID: 10 #10
+SLH_RIGHT: 10 # = SLH_LEFT
+SLV_TOP: 3 #20
+SLV_MID: 3 #10
+SLV_BOTTOM: 3 # = SLV_TOP
+
+
+# Constraint introduced for spikes/pins
+DIVISORS: [3, 4, 6, 12, 24]
+
+# Possible number of sheets per strip
+SHEETS_PER_STRIP: [4, 5, 6, 7, 8, 9, 10]
+
+# Binary parameter - strips all have the same dimensions if true, or
+# the last strip is smaller if false
+UNIFORM_STRIPS: True

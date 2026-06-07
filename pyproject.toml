@@ -1,0 +1,22 @@
+[tool.poetry]
+name = "poetry-lpo"
+version = "0.1.0"
+description = ""
+authors = ["Alex Saja", "Marius Negru"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = ">=3.9.19"
+numpy = "1.23.5"
+ortools = "9.7.2996"
+matplotlib = "3.7.1"
+PyYAML = "6.0.1"
+python-box = "*"
+streamlit = "*"
+watchdog = "*"
+
+[tool.poetry.dev-dependencies]
+ipython = "*"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
